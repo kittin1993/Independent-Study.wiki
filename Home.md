@@ -1,5 +1,8 @@
 Welcome to the Independent-Study wiki!
 
+**S3 Command Line**
+aws s3 cp s3://yumengxemr/ISlog/fio/ ./ --recursive --region us-east-1
+
 **The format of latency log of fio**
 
 > Format of entries is:
