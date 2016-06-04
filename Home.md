@@ -1,5 +1,8 @@
 Welcome to the Independent-Study wiki!
 
+**Mount EBS**
+http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html
+
 **S3 Command Line**
 aws s3 cp s3://yumengxemr/ISlog/fio/ ./ --recursive --region us-east-1
 
