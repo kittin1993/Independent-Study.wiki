@@ -6,6 +6,10 @@ http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html
 **S3 Command Line**
 aws s3 cp s3://yumengxemr/ISlog/fio/ ./ --recursive --region us-east-1
 
+Fio
+reference
+https://github.com/khailey/fio_scripts
+
 **The format of latency log of fio**
 
 > Format of entries is:
