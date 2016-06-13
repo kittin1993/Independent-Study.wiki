@@ -1,7 +1,22 @@
 Welcome to the Independent-Study wiki!
 
+**fio command**
+
+sudo fio --filename=/pretest/1M_file --rw=read --bs=128k --iodepth=32 --ioengine=libaio --direct=1 --name=volume-initialize --size=1000000 --output=1M_fio_result_s_1 --write_lat_log=1M_lat_s_1
+
+**generate file**
+sudo dd if=/dev/urandom of=10G_file bs=1000000 count=10000
+
 **Mount EBS**
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html
+
+lsblk
+sudo file -s /dev/xvdf
+sudo mkfs -t ext4 /dev/xvdf
+sudo mkdir /data
+sudo mount /dev/xvdf /data
+
+sudo chmod +x genefile.sh
 
 **S3 Command Line**
 aws s3 cp s3://yumengxemr/ISlog/fio/ ./ --recursive --region us-east-1
