@@ -48,3 +48,12 @@ https://github.com/khailey/fio_scripts
 > 
 > In particular, /analysis/fio_log_parsers.R has read_bw_log() and
 > read_lat_log() functions.
+
+
+bash get execution time:
+#!/bin/bash
+start=`date +%s`
+
+end=`date +%s`
+runtime=$((end-start))
+echo "Runtime was $runtime"
