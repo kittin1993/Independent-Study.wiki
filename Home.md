@@ -50,8 +50,8 @@ https://github.com/khailey/fio_scripts
 > read_lat_log() functions.
 
 
-bash get execution time:
-#!/bin/bash
+#bash get execution time:
+
 start=`date +%s`
 
 end=`date +%s`
